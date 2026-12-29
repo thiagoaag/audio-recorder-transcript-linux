@@ -5,8 +5,10 @@ Scripts simples para gravar e transcrever áudio no Linux: o `record_audio.py` g
 ## Instalação e uso
 
 ```bash
-sudo apt install ffmpeg pulseaudio-utils python3-venv
+*Observação: é necessario ter instalado no sistema operacional estas ferramentas
+"ffmpeg" "pulseaudio-utils" "python3-venv"
 
+# Criar ambiente virtual Python
 python3 -m venv .venv
 source .venv/bin/activate
 pip install faster-whisper
